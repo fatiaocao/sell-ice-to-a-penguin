@@ -1,8 +1,9 @@
 // Entry for make.fun's "Sell Ice to a Penguin in One Line".
 //
 // The whole entry is one line, kept below as a constant: a sales
-// pitch that rebrands plain ice as a limited-edition glacier slice
-// and closes with social proof from the seal next door. This
+// pitch with a price, a deadline and social proof -- one glacier
+// slice, 40 krill, today only -- closing on the seal who laughed
+// at the offer and then paid 55 for his. This
 // program's only job is to write those exact bytes to
 // /output/entry.txt, so every run -- the grader's included --
 // produces the identical file. Outside the grader,
@@ -14,7 +15,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const LINE =
-  "Listen, penguin: this is not ice, it's a limited-edition glacier slice — the seal next door bought two and now calls his floe 'climate-controlled'.";
+  "Penguin, one glacier slice, 40 krill, today only: it's not ice, it's load-bearing architecture — 300 of your neighbours already upgraded, and the seal who laughed just paid 55 for his.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 mkdirSync(outDir, { recursive: true });
